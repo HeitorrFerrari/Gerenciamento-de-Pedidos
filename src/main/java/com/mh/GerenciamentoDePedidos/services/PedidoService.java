@@ -24,6 +24,6 @@ public class PedidoService {
         return pedidoRepository.findById(id).get();
     }
     public void deletarPedido (Long id){
-
+        pedidoRepository.deleteById(id);
     }
 }
