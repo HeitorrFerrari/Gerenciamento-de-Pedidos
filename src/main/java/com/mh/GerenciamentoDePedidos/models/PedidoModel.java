@@ -5,8 +5,8 @@ import jakarta.persistence.*;
 
 import java.math.BigDecimal;
 
-@Entity
-@Table(name= "tb_produto")
+@Entity(name = "Pedido")
+@Table(name= "tb_pedido")
 public class PedidoModel {
 
     @Id
