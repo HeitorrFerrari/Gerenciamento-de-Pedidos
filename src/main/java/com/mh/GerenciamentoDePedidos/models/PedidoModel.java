@@ -4,6 +4,7 @@ package com.mh.GerenciamentoDePedidos.models;
 import jakarta.persistence.*;
 
 import java.math.BigDecimal;
+import java.time.LocalDateTime;
 
 @Entity(name = "Pedido")
 @Table(name= "tb_pedido")
@@ -13,15 +14,15 @@ public class PedidoModel {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
 
     private Long id;
-    private String nome;
-    private BigDecimal preco;
-    private Integer estoque;
+    private LocalDateTime data;
+    private BigDecimal valorTotal;
+    private String status;
 
-    public PedidoModel(Long id, String nome, BigDecimal preco, Integer estoque) {
+    public PedidoModel(Long id, LocalDateTime data, BigDecimal valorTotal, String status) {
         this.id = id;
-        this.nome = nome;
-        this.preco = preco;
-        this.estoque = estoque;
+        this.data = data;
+        this.valorTotal = valorTotal;
+        this.status = status;
     }
 
     public Long getId() {
@@ -32,27 +33,27 @@ public class PedidoModel {
         this.id = id;
     }
 
-    public String getNome() {
-        return nome;
+    public LocalDateTime getData() {
+        return data;
     }
 
-    public void setNome(String nome) {
-        this.nome = nome;
+    public void setData(LocalDateTime data) {
+        this.data = data;
     }
 
-    public BigDecimal getPreco() {
-        return preco;
+    public BigDecimal getValorTotal() {
+        return valorTotal;
     }
 
-    public void setPreco(BigDecimal preco) {
-        this.preco = preco;
+    public void setValorTotal(BigDecimal valorTotal) {
+        this.valorTotal = valorTotal;
     }
 
-    public Integer getEstoque() {
-        return estoque;
+    public String getStatus() {
+        return status;
     }
 
-    public void setEstoque(Integer estoque) {
-        this.estoque = estoque;
+    public void setStatus(String status) {
+        this.status = status;
     }
 }
