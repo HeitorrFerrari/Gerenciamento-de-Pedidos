@@ -35,6 +35,11 @@ public class PedidoController {
         return ResponseEntity.ok().body(request);
     }
 
+    @GetMapping("/{id}")
+    public PedidoModel buscarId(@PathVariable Long id) {
+        return pedidoService.buscarId(id);
+    }
+
     @DeleteMapping("/{id}")
     public ResponseEntity<?>deletarPedido (@PathVariable Long id){
         pedidoService.deletarPedido(id);
