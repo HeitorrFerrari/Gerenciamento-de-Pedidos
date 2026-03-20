@@ -15,7 +15,11 @@ public class PedidoModel {
 
     private Long id;
     private LocalDateTime data;
+
+    @Column(name = "valor_pedido")
     private BigDecimal valorTotal;
+
+    @Column(name = "status_pedido")
     private String status;
 
     public PedidoModel(Long id, LocalDateTime data, BigDecimal valorTotal, String status) {
